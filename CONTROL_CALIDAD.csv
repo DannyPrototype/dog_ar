@@ -1,1 +1,4 @@
 producto_id,fase,criterio,metodo,evidencia,resultado,estado,limitaciones,fecha
+raza:golden_retriever,geometria,realismo visual,render Blender,https://drive.google.com/drive/folders/1PplOfzHiW11zD_FHDNRV5g3bs9SagLgP,800000 triángulos maestro,pendiente_aprobacion,base CC0 adaptada; anatomía y edad aproximadas,2026-12-31
+raza:golden_retriever,geometria,optimización móvil,reimportación y render Blender,https://drive.google.com/drive/folders/1PplOfzHiW11zD_FHDNRV5g3bs9SagLgP,94000 triángulos y 4757224 bytes,verificado,72671 aristas no manifold; no apto para impresión,2026-12-31
+raza:golden_retriever,visor_RA,publicación visor de prueba,despliegue,https://dog-ar-golden-preview.prototype-mechanical.chatgpt.site,publicado,pendiente_prueba_dispositivo,RA no validada en Samsung; GitHub Pages oficial no publicado,2026-12-31
