@@ -1,0 +1,2 @@
+# Progreso — dog_ar
+2026-12-31: carpeta Drive dog_ar y repositorio público DannyPrototype/dog_ar confirmados; permisos de escritura reportados. Preparación de catálogo por raza, conformación, medidas y categoría. Sin productos ni fotografías recibidos. GitHub Pages no habilitado por este proyecto. Integración real de Three.js, WebXR y pose canina pendiente de fase 4. Fase 1 comienza al recibir imágenes.
