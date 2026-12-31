@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "project": "dog_ar",
+  "publication": {"pages_authorized": false, "status": "not_published"},
+  "target_devices": ["Samsung Galaxy S24 Plus", "Ubuntu"],
+  "categories": ["ropa", "accesorios"],
+  "body_shapes": ["compacto", "esbelto", "alargado", "robusto", "otra"],
+  "measurement_units": "cm",
+  "phases": ["analysis", "geometry", "materials", "viewer_ar_try_on", "validation_publication"],
+  "products": []
+}
