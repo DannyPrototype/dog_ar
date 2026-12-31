@@ -1,0 +1,2 @@
+# Uso local en Ubuntu
+Desde la raíz de dog_ar: `python3 -m http.server 8000`. Abrir http://localhost:8000. La interfaz base funciona sin CDN, pero carga manifest.json mediante HTTP. Para iniciar un producto: `python3 scripts/nuevo_producto.py DOG_AR-001 "Nombre real" --categoria ropa` (o accesorios). Ejecutar `python3 scripts/validar.py` y `node --test tests/catalogo.test.cjs`. No publicar Pages hasta decisión expresa.
