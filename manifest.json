@@ -1,11 +1,55 @@
 {
   "schema_version": 2,
   "project": "dog_ar",
-  "publication": {"pages_authorized": false, "status": "not_published"},
-  "target_devices": ["Samsung Galaxy S24 Plus", "Ubuntu"],
-  "categories": ["ropa", "accesorios"],
-  "body_shapes": ["compacto", "esbelto", "alargado", "robusto", "otra"],
+  "publication": {
+    "pages_authorized": false,
+    "status": "not_published"
+  },
+  "target_devices": [
+    "Samsung Galaxy S24 Plus",
+    "Ubuntu"
+  ],
+  "categories": [
+    "ropa",
+    "accesorios"
+  ],
+  "body_shapes": [
+    "compacto",
+    "esbelto",
+    "alargado",
+    "robusto",
+    "otra"
+  ],
   "measurement_units": "cm",
-  "phases": ["analysis", "geometry", "materials", "viewer_ar_try_on", "validation_publication"],
-  "products": []
+  "phases": [
+    "analysis",
+    "geometry",
+    "materials",
+    "viewer_ar_try_on",
+    "validation_publication"
+  ],
+  "products": [],
+  "breeds": [
+    {
+      "id": "golden_retriever",
+      "label": "Golden Retriever",
+      "age_months_approx": 18,
+      "withers_cm_nominal": 60,
+      "body_shape": "robusto",
+      "model_status": "realistic_v3_pending_approval",
+      "model_source": {
+        "name": "Grab3D",
+        "license": "CC0",
+        "url": "https://grab3d.com/models/animals/golden-retriever/",
+        "adaptation": "custom pose, torso, color and scale; not a scan"
+      },
+      "drive_folder": "https://drive.google.com/drive/folders/1PplOfzHiW11zD_FHDNRV5g3bs9SagLgP",
+      "preview_url": "https://dog-ar-golden-preview.prototype-mechanical.chatgpt.site",
+      "triangles": {
+        "master": 800000,
+        "mobile": 94000
+      },
+      "fit_accuracy": "not_validated"
+    }
+  ]
 }
